@@ -1,0 +1,523 @@
+/* 
+  Localizable.strings (English)
+  baldapp
+  
+  Created by Théophile toulemonde on 27/12/2025.
+*/
+
+// MARK: - General
+"app.name" = "BaldApp";
+"app.tagline" = "Personalized hair assessment and care";
+
+// MARK: - Home View
+"home.getStarted" = "Get Started";
+"home.getStartedSubtitle" = "Access the application";
+"home.analyzePhoto" = "Analyze with AI Photo";
+"home.features" = "OUR FEATURES";
+"home.feature.analysis" = "AI Analysis";
+"home.feature.products" = "Products";
+"home.feature.routine" = "Routine";
+"home.feature.support" = "Support";
+
+// MARK: - Analysis
+"analysis.title" = "AI Analysis";
+"analysis.description" = "Take or import a photo of your scalp";
+"analysis.analyzeButton" = "Analyze Photo";
+"analysis.analyzing" = "Analyzing...";
+"analysis.close" = "Close";
+"analysis.tips.title" = "Tips for accurate analysis";
+"analysis.error" = "Error during analysis";
+
+// MARK: - Diagnostic
+"diagnostic.title" = "Diagnostic";
+"diagnostic.close" = "Close";
+"diagnostic.noData" = "No diagnostic available";
+"diagnostic.noDataDescription" = "Perform an analysis to see your diagnostic results";
+"diagnostic.phase.preventive" = "Preventive phase";
+
+// MARK: - Products
+"products.title" = "Products";
+"products.search" = "Search a product";
+"products.personalized" = "Personalized Selection";
+"products.all" = "All Products";
+
+// MARK: - Routine
+"routine.title" = "Routine";
+"routine.agenda" = "Care Schedule";
+"routine.noItems" = "No care scheduled";
+"routine.noItemsDescription" = "Add products to your schedule to receive reminders";
+"routine.today" = "Today";
+"routine.addCare" = "Add Care";
+
+// MARK: - Add Care Item
+"care.add.title" = "Add Care";
+"care.add.cancel" = "Cancel";
+"care.add.save" = "Add";
+"care.add.info.title" = "Care Information";
+"care.add.productName" = "Product or care name *";
+"care.add.productName.required" = "Name is required";
+"care.add.careType" = "Care Type";
+"care.add.schedule.title" = "Schedule *";
+"care.add.schedule.required" = "Select at least one time";
+"care.add.schedule.custom" = "Custom time";
+"care.add.schedule.time" = "Time";
+"care.add.frequency.title" = "Frequency";
+"care.add.frequency.selectDays" = "Select days of the week";
+"care.add.notifications.title" = "Notifications";
+"care.add.notifications.enable" = "Enable notifications";
+"care.add.notifications.request" = "Request authorization";
+"care.add.notes.title" = "Notes (optional)";
+"care.add.notes.placeholder" = "Add notes...";
+
+// MARK: - Profile
+"profile.title" = "Profile";
+"profile.signIn" = "Sign In";
+"profile.signInDescription" = "Sign in with your Apple account to access your profile and track your analyses";
+"profile.memberSince" = "Member since %@";
+"profile.stats.analyses" = "Analyses";
+"profile.stats.activeDays" = "Active Days";
+"profile.stats.progress" = "Progress";
+"profile.dailyReminders" = "Daily Reminders";
+"profile.dailyReminders.description" = "Come back to the app every day";
+"profile.dailyReminders.activate" = "Enable notifications";
+"profile.help" = "Help & Support";
+"profile.help.subtitle" = "FAQ and contact";
+"profile.privacy" = "Privacy";
+"profile.privacy.subtitle" = "Data and security";
+"profile.signOut" = "Sign Out";
+"profile.testMode" = "Test Mode (Development)";
+
+// MARK: - Chat
+"chat.title" = "AI Specialist";
+"chat.welcome" = "Hello! 👋";
+"chat.doctor.name" = "I am Dr. Expert";
+"chat.doctor.description" = "Hair care specialist. Ask me your questions!";
+"chat.placeholder" = "Type your message...";
+"chat.send" = "Send";
+
+// MARK: - Notifications
+"notification.careReminder.title" = "⏰ Care Reminder";
+"notification.careReminder.body" = "Time to use %@";
+"notification.notAuthorized" = "Notifications not authorized";
+"notification.notAuthorized.message" = "Please authorize notifications in app settings to receive reminders.";
+
+// MARK: - Time of Day
+"time.morning" = "Morning";
+"time.noon" = "Noon";
+"time.afternoon" = "Afternoon";
+"time.evening" = "Evening";
+"time.night" = "Night";
+
+// MARK: - Care Types
+"careType.shampoo" = "Shampoo";
+"careType.serum" = "Serum";
+"careType.supplement" = "Supplement";
+"careType.treatment" = "Treatment";
+"careType.mask" = "Mask";
+"careType.other" = "Other";
+
+// MARK: - Frequency
+"frequency.daily" = "Daily";
+"frequency.custom" = "Custom";
+"frequency.weekly" = "Weekly";
+
+// MARK: - Days
+"day.sunday" = "S";
+"day.monday" = "M";
+"day.tuesday" = "T";
+"day.wednesday" = "W";
+"day.thursday" = "T";
+"day.friday" = "F";
+"day.saturday" = "S";
+
+// MARK: - Errors
+"error.network" = "Network error";
+"error.server" = "Server error";
+"error.decoding" = "Decoding error";
+"error.encoding" = "Encoding error";
+"error.invalidImage" = "Invalid image";
+"error.invalidURL" = "Invalid URL";
+
+// MARK: - Diagnostic Score Titles (Gen Z)
+"diagnostic.score.title.80plus" = "👑 HAIR KING/QUEEN 👑";
+"diagnostic.score.title.60to79" = "😎 MAIN STREAM STYLE 😎";
+"diagnostic.score.title.50to59" = "😊 WE'RE HANDLING IT 💪";
+"diagnostic.score.title.40to49" = "😄 OPTIMISTIC MODE ACTIVATED 😄";
+"diagnostic.score.title.30to39" = "🥚 AERO-DYNAMIC MODE 🥚";
+"diagnostic.score.title.below30" = "🥚 STREAMLINE MODE ON 🥚";
+
+// MARK: - Diagnostic Score Descriptions (Gen Z)
+"diagnostic.score.desc.80plus" = "Legendary hair! You're literally the GOAT of hair density 🐐👑";
+"diagnostic.score.desc.60to79" = "We're on the right track bro! Your hair already thanks you, keep it up! 🔥💪";
+"diagnostic.score.desc.50to59" = "Excellent foundation! This is when we're gonna turn this into total success! 🚀✨";
+"diagnostic.score.desc.40to49" = "Every expert started somewhere! You have everything it takes to succeed! 💎🔥";
+"diagnostic.score.desc.30to39" = "This is the beginning of an incredible transformation! Hold on, it's gonna be epic! 🌟💪";
+"diagnostic.score.desc.below30" = "The best time to start is now! Your future self will thank you! 🚀💎";
+
+// MARK: - Metric Descriptions (Gen Z)
+"metric.frontal.70plus" = "We're gonna transform this together! Every action counts and we'll make it, promise! 💪🚀";
+"metric.frontal.50to69" = "Awesome! We've identified what we can improve, now let's do it together! 🔥✨";
+"metric.frontal.30to49" = "Excellent! Your front is stable, we'll just optimize to keep it top! 🏆💪";
+"metric.frontal.below30" = "Perfect! Your front is at the top of its game, we're maintaining this perfection! 👑✨";
+
+"metric.vertex.70plus" = "Incredible! Your vertex density is impressive, keep it up! 🏔️🔥";
+"metric.vertex.50to69" = "Great foundation! With the right care, it's gonna get even better, we believe! 🌱💪";
+"metric.vertex.30to49" = "Huge potential! This is the perfect time to start your transformation! 🌟🚀";
+"metric.vertex.below30" = "We're gonna build something incredible! Every day is a new chance! 💎✨";
+
+"metric.global.70plus" = "Wow! Your global density is at the top, you're an example to follow! 🌳👑";
+"metric.global.50to69" = "Solid foundation! We're gonna optimize this to reach new heights! 🚀💪";
+"metric.global.30to49" = "Here we go for an incredible evolution! We're gonna improve this together! 🌟🔥";
+"metric.global.below30" = "Unlimited potential! This is where it all begins, hang in there! 💎🚀";
+
+// MARK: - Diagnostic Views
+"diagnostic.metrics.title" = "Individual metrics";
+"diagnostic.metric.frontal" = "Frontal Recession";
+"diagnostic.metric.vertex" = "Vertex Density";
+"diagnostic.metric.global" = "Global Density";
+"diagnostic.share.score" = "🔥 Share my score";
+"diagnostic.share.subtitle" = "✨ Show your diagnosis to the world";
+"diagnostic.access.app" = "🚀 Access app";
+"diagnostic.access.subtitle" = "💫 Continue your hair routine";
+"diagnostic.journey.title" = "🎬 Transformation Journey";
+"diagnostic.noAnalysis" = "🚀 No diagnostic available";
+"diagnostic.noAnalysis.desc" = "✨ Perform an analysis to see your diagnostic results and unlock your personalized routine!";
+
+// MARK: - Home View (Updated Gen Z)
+"home.feature.diagnostic.title" = "Detailed diagnostic in 30 seconds";
+"home.feature.diagnostic.subtitle" = "📸 Instant AI analysis";
+"home.feature.shop.title" = "Access shop";
+"home.feature.ia.title" = "Specialized AI";
+"home.feature.ia.subtitle" = "Chat with an expert 7/7 days";
+
+// MARK: - Progress View
+"progress.title" = "🎬 Transformation Journey";
+"progress.overview" = "📊 Overview";
+"progress.weekly" = "📈 Evolution";
+"progress.improvement" = "improvement";
+"progress.journey.days" = "In %d days of journey";
+"progress.stats.streaks" = "Streaks";
+"progress.stats.analyses" = "Analyses";
+"progress.stats.days" = "Days";
+"progress.weekly.title" = "Weekly evolution";
+"progress.weekly.last6" = "Last 6 weeks";
+"progress.trend" = "Trend:";
+"progress.trend.rising" = "✅ Constantly rising!";
+"progress.detail.before" = "Before";
+"progress.detail.after" = "After";
+
+// MARK: - Progress Titles
+"progress.title.20plus" = "INSANE TRANSFORMATION 🔥";
+"progress.title.10to19" = "CRUSHING THE GAME 💪";
+"progress.title.1to9" = "THE JOURNEY BEGINS 🚀";
+"progress.title.0" = "THE VIBE STARTS NOW ✨";
+
+// MARK: - Progress Subtitles
+"progress.subtitle.20plus" = "You're crushing it bro! 💎✨";
+"progress.subtitle.10to19" = "Progress is real, let's keep it up! 🔥";
+"progress.subtitle.1to9" = "Every step counts, keep going! 💪";
+"progress.subtitle.0" = "The best time to start is now! 🌱";
+
+// MARK: - Analysis History
+"history.title" = "📸 History";
+"history.empty.title" = "No analysis yet";
+"history.empty.desc" = "Start by doing your first analysis! 🚀";
+"history.analysis.count" = "%d analysis";
+"history.analysis.count.plural" = "%d analyses";
+"history.global.score" = "Global score: %d/100";
+"history.stage" = "Stage %@";
+"history.date" = "%@ • %@";
+
+// MARK: - Products (Updated)
+"products.buy.now" = "Buy now";
+"products.categories.all" = "All";
+"products.categories.repousse" = "Growth";
+"products.categories.camouflage" = "Camouflage";
+"products.categories.soins" = "Care";
+"products.categories.complements" = "Supplements";
+"products.section.camouflage" = "🎨 Camouflage";
+"products.section.repousse" = "🌱 Growth";
+"products.section.soins" = "🧴 Care & Shampoos";
+"products.section.complements" = "💊 Dietary Supplements";
+
+// MARK: - Auth View
+"auth.tagline" = "Your legendary hair diagnostic 🔥";
+"auth.feature.analysis" = "AI Analysis in 30 seconds";
+"auth.feature.progress" = "Track your progress";
+"auth.feature.expert" = "AI Expert available 7/7";
+"auth.feature.products" = "Products adapted for you";
+"auth.signin.text" = "Sign in with your Apple account";
+"auth.privacy.text" = "Your data is stored locally on your device. No data is shared with third parties.";
+
+// MARK: - Diagnostic New Analysis
+"diagnostic.newAnalysis.title" = "🔄 New diagnostic";
+"diagnostic.newAnalysis.subtitle" = "📸 Perform a new analysis";
+
+// MARK: - Home View Additional
+"home.tagline" = "✨ Your hair diagnostic in 30 sec 🔥";
+"home.start.button" = "🚀 Get Started";
+"home.start.subtitle" = "Access the application";
+"home.diagnostic.button" = "📸 Detailed diagnostic";
+
+// MARK: - Empty Diagnostic
+"diagnostic.empty.title" = "🚀 No diagnostic available";
+"diagnostic.empty.description" = "⚡ Perform an analysis to see your diagnostic results 🔥";
+"diagnostic.empty.button" = "🤖 Detailed diagnostic in 30 seconds";
+
+// MARK: - Home View Complete
+"home.subtitle" = "Personalized hair assessment and care";
+"home.start.button.full" = "🚀 Get Started";
+"home.diagnostic.button.full" = "📸 Detailed diagnostic";
+"home.diagnostic.button.subtitle" = "in 30 seconds";
+
+// MARK: - Analysis View Complete
+"analysis.subtitle" = "📸 Take or import up to 2 photos of your scalp";
+"analysis.add.photo" = "Add a photo";
+"analysis.no.image" = "No image selected";
+"analysis.choose.option" = "Choose an option below";
+"analysis.take.photo" = "Take a photo";
+"analysis.gallery" = "Gallery";
+"analysis.photos.count" = "%d/2 photos";
+"analysis.tips.title.full" = "Tips for accurate analysis";
+"analysis.analyze.button" = "🤖 Analyze";
+"analysis.analyzing.full" = "⚡ Analyzing...";
+"analysis.error.full" = "Error during analysis";
+"analysis.camera.unavailable" = "Camera is not available on this device";
+"analysis.close.button" = "Close";
+
+// MARK: - Routine View Complete
+"routine.planning.title" = "My Schedule";
+"routine.care.active" = "Active care";
+"routine.notifications.enabled" = "Enabled";
+"routine.notifications.disabled" = "Disabled";
+"routine.care.day" = "Care for %@";
+"routine.add.button" = "➕ Add";
+"routine.empty.state" = "No care scheduled for this date";
+"routine.empty.state.desc" = "Add a care item to organize your hair routine!";
+
+// MARK: - Chat View Complete
+"chat.input.placeholder" = "💬 Type your message...";
+
+// MARK: - Profile View Complete
+"profile.member.since" = "⭐ Member since %@";
+"profile.active.days" = "Active Days";
+"profile.progress.label" = "Progress";
+
+// MARK: - Analysis View Tips
+"analysis.tip.lighting" = "Take the photo in a well-lit area";
+"analysis.tip.visible" = "Make sure your scalp is visible";
+"analysis.tip.shadows" = "Avoid shadows and reflections";
+"analysis.tip.dry" = "Dry hair preferred";
+"analysis.analyze.one" = "🚀 Analyze photo";
+"analysis.analyze.multiple" = "🚀 Analyze photos";
+
+// MARK: - Routine View Additional
+"routine.notifications.title" = "Notifications";
+"routine.error.message" = "Sorry, an error occurred. Please try again.";
+
+// MARK: - Chat View Additional
+"chat.welcome.hello" = "👋 Hello!";
+"chat.welcome.doctor" = "🤖 I am Dr. Bald";
+"chat.welcome.description" = "💡 Hair specialist 24/7! Ask me your questions 🔥";
+
+// MARK: - Routine View Empty State
+"routine.empty.title" = "🚀 No care scheduled";
+"routine.empty.description" = "➕ Add your first products to start your routine 🔥";
+
+// MARK: - Home View Features
+"home.features.title" = "OUR FEATURES";
+"home.feature.analysis.title" = "AI Photo Analysis";
+"home.feature.analysis.desc" = "Instant automatic diagnosis ⚡";
+"home.feature.diagnostic.real.title" = "Real and honest diagnostic";
+"home.feature.diagnostic.real.desc" = "Transparent and accurate assessment 💎";
+"home.feature.ia.full.title" = "Specialized AI";
+"home.feature.ia.full.desc" = "Chat with an expert 7/7 🔥";
+"home.feature.routine.title" = "Personalized routine";
+"home.feature.routine.desc" = "Custom care program 🎨";
+"home.feature.nutrition.title" = "Nutrition advice";
+"home.feature.nutrition.desc" = "Diet for healthy hair 🌿";
+"home.feature.shop.desc" = "Personalized recommendations ✨";
+
+// MARK: - Products View
+"products.search.placeholder" = "Search a product...";
+"products.camouflage.title" = "🎨 Camouflage Products";
+"products.camouflage.subtitle" = "Effectively mask your baldness";
+"products.repousse.title" = "🌱 Hair Growth";
+"products.repousse.subtitle" = "Stimulate your hair growth";
+"products.personalized.title" = "Personalized Selection";
+"products.personalized.desc" = "These products are specifically recommended for your baldness stage and can improve hair density.";
+"products.soins.subtitle" = "Take care of your hair daily";
+"products.complements.subtitle" = "Essential nutrients for hair health";
+"products.camouflage.instant" = "Instant camouflage";
+"products.density.gain" = "+%d%% density";
+
+// MARK: - Product Badges
+"product.badge.recommended" = "Recommended";
+"product.badge.popular" = "Popular";
+"product.badge.premium" = "Premium";
+"product.badge.natural" = "Natural";
+"product.badge.bestseller" = "Best seller";
+"product.badge.nouveau" = "New";
+
+
+
+// MARK: - FAQ View
+"faq.title" = "Frequently Asked Questions";
+"faq.subtitle" = "Find the answers to your questions";
+"faq.close" = "Close";
+"faq.contact.title" = "Can't find your answer?";
+"faq.contact.subtitle" = "Contact our support team";
+"faq.contact.button" = "Contact us";
+"faq.q1.question" = "How does AI photo analysis work?";
+"faq.q1.answer" = "Our AI uses advanced computer vision algorithms to analyze photos of your scalp. Take up to 2 photos from different angles (front and top), and our system evaluates hair density, frontal recession, and other indicators to provide an accurate diagnosis in less than 30 seconds.";
+"faq.q2.question" = "Are the results reliable?";
+"faq.q2.answer" = "Our system is based on standardized medical evaluations (Norwood scale) and uses algorithms trained on thousands of images. The results provide an accurate indication, but do not replace a professional medical consultation. For a definitive diagnosis, consult a dermatologist.";
+"faq.q3.question" = "How many photos can I send for analysis?";
+"faq.q3.answer" = "You can send up to 2 photos of your scalp. We recommend taking a front photo and one from above (vertex) to get the best results. Make sure the photos are taken in a well-lit area with the scalp clearly visible.";
+"faq.q4.question" = "How do I configure my care reminders?";
+"faq.q4.answer" = "Go to the 'Routine' tab and click the 'Add' button. You can choose your products, intake times (morning, noon, evening, etc.) and set the recurrence (daily, weekdays, weekend or custom). Notifications will automatically trigger at the configured times.";
+"faq.q5.question" = "Can I use the app without creating an account?";
+"faq.q5.answer" = "No, signing in with Apple is required to use the application. This allows us to save your analyses, your personalized routine, and your data securely. Your data remains private and is never shared.";
+"faq.q6.question" = "How can the specialized AI help me?";
+"faq.q6.answer" = "The specialized AI is available 7/7 and can answer all your questions about baldness, hair care, recommended products and your routine. It adapts to your profile and provides personalized advice based on your diagnosis.";
+"faq.q7.question" = "Are the recommended products medically tested?";
+"faq.q7.answer" = "We only recommend scientifically recognized products containing validated ingredients for hair growth (such as minoxidil, finasteride, biotin, etc.). Each product is selected based on your profile and your stage of baldness.";
+"faq.q8.question" = "Can I track my progress over time?";
+"faq.q8.answer" = "Yes! The application records all your analyses. You can see the evolution of your hair density and frontal recession in the 'Diagnostic' tab. We recommend doing a new analysis every 3-6 months to track your progress.";
+"faq.q9.question" = "What should I do if the results indicate an advanced stage?";
+"faq.q9.answer" = "If the results indicate an advanced stage, we strongly recommend that you consult a dermatologist or hair specialist. A professional diagnosis is essential to establish a treatment plan adapted to your situation.";
+"faq.q10.question" = "Is my data secure?";
+"faq.q10.answer" = "Absolutely. Your photos and personal data are encrypted and stored securely. We strictly respect your privacy and never share your information with third parties. You can manage your privacy preferences in the application settings.";
+
+// MARK: - Privacy Policy View
+"privacy.title" = "Privacy Policy";
+"privacy.lastUpdate" = "Last updated: January 2026";
+"privacy.close" = "Close";
+"privacy.section1.title" = "Data Controller";
+"privacy.section1.content" = "The data controller is PMEplus, SAS registered in the Reims Trade and Companies Register under number 988 874 673, whose registered office is located at 130 Boulevard Albert 1er, 51100 Reims, France.\n\nContact: pmeplus51@gmail.com";
+"privacy.section2.title" = "Data Collected";
+"privacy.section2.content" = "As part of using the BaldApp application, PMEplus may collect the following data:\n\n• Identification data: name, first name, email address (via Sign in with Apple), Apple user ID\n• Connection data: IP address, connection logs (via iCloud)\n• Service-related data: analyzed photos (temporarily), diagnostic results, analysis history, recommended products\n• Routine data: care schedule, configured reminders, notifications\n• Profile data: profile photo (optional), usage statistics\n\nAll data is stored locally on your iOS device and synchronized via iCloud if enabled. Photos are sent only for AI analysis and are not stored by our servers.";
+"privacy.section3.title" = "Processing Purposes";
+"privacy.section3.content" = "The collected data is used for:\n\n• Providing the AI analysis service for your scalp\n• Generating personalized diagnostics and product recommendations\n• Managing your care routine and sending notification reminders\n• Improving the functioning and accuracy of the application\n• Ensuring technical support and service security\n• Complying with legal obligations";
+"privacy.section4.title" = "Legal Basis for Processing";
+"privacy.section4.content" = "Data processing is based on:\n\n• User consent (sign in via Sign in with Apple)\n• Contract performance (use of the application and services provided)\n• PMEplus's legitimate interest (continuous improvement of the service, security)\n• Compliance with legal obligations (data security, GDPR)";
+"privacy.section5.title" = "Data Recipients";
+"privacy.section5.content" = "Your personal data is never sold or shared with third parties for commercial purposes.\n\nIt may only be shared with:\n\n• Apple services (iCloud for synchronization, Sign in with Apple for authentication)\n• Our AI analysis provider (n8n) for temporary photo processing\n• Legal authorities in case of legal obligation\n\nPhotos are sent only for analysis and deleted after processing.";
+"privacy.section6.title" = "Retention Period";
+"privacy.section6.content" = "• Account data: retained as long as the account is active or until deletion by the user\n• Analysis photos: deleted immediately after processing, not stored on our servers\n• Diagnostic data: stored locally on your device, synchronized via iCloud if enabled\n• Routine data: stored locally on your device\n• Technical data (logs): retained for a maximum of 12 months\n• Data deleted by the user: permanently deleted within 30 days";
+"privacy.section7.title" = "Data Security";
+"privacy.section7.content" = "PMEplus implements all necessary technical and organizational measures to protect your data:\n\n• Encryption of data in transit (HTTPS)\n• Secure storage via Apple services (iCloud)\n• Restricted access to data\n• No photo storage on our servers\n• Compliance with iOS and Apple security standards\n\nYour data benefits from the enhanced security of Apple services.";
+"privacy.section8.title" = "User Rights";
+"privacy.section8.content" = "In accordance with GDPR and the Data Protection Act, you have the following rights:\n\n• Right of access to your personal data\n• Right to rectification of your data\n• Right to deletion of your data\n• Right to data portability\n• Right to object to processing\n• Right to restriction of processing\n• Right to withdraw your consent at any time\n\nThese rights can be exercised:\n• Directly in the application (account deletion, data export)\n• By email to pmeplus51@gmail.com";
+"privacy.section9.title" = "Location Data";
+"privacy.section9.content" = "The BaldApp application does not collect your geographic location data. Only data necessary for the functioning of the application is collected (see section 2).";
+"privacy.section10.title" = "Transfer Outside EU";
+"privacy.section10.content" = "Apple services (iCloud, Sign in with Apple) may use servers outside the EU. These transfers are governed by:\n\n• Standard contractual clauses of the European Commission (SCC)\n• Apple's contractual guarantees (GDPR compliance)\n\nThis ensures an adequate level of protection for your data.";
+"privacy.section11.title" = "Cookies and Trackers";
+"privacy.section11.content" = "The BaldApp application uses standard iOS technologies:\n\n• Device identifiers (for synchronization via iCloud)\n• Authentication tokens (Sign in with Apple)\n• No third-party cookies or advertising trackers\n• No advertising analytics collection\n\nNo cookies are used in the iOS application.";
+"privacy.section12.title" = "Complaints";
+"privacy.section12.content" = "If you believe your rights have not been respected, you can file a complaint with the CNIL (Commission Nationale de l'Informatique et des Libertés):\n\n• Website: www.cnil.fr\n• Address: 3 Place de Fontenoy - TSA 80715 - 75334 PARIS CEDEX 07\n• Phone: 01 53 73 22 22";
+"privacy.contact.title" = "Questions or requests?";
+"privacy.contact.subtitle" = "For any questions regarding this privacy policy or to exercise your rights, contact us:";
+
+
+// MARK: - Product Names and Descriptions
+"product.fibres.name" = "Densifying Hair Fibers – Instant Camouflage for Thinning Areas";
+"product.fibres.desc" = "Natural fibers to visually densify thinning areas";
+"product.poudre.name" = "Hair Powder Camouflage – Instant Density & Natural Effect";
+"product.poudre.desc" = "Instantly masks thinning areas with a natural effect";
+"product.spray.name" = "Hair Growth Spray – Stimulation & Scalp Repair";
+"product.spray.desc" = "Stimulating spray for hair growth and scalp repair";
+"product.batana.name" = "Batana Oil – Growth & Hair Strengthening (50ml)";
+"product.batana.desc" = "Natural oil to stimulate growth and strengthen hair";
+"product.shampooing.name" = "Anti-Hair Loss Shampoo Caffeine & Ginger – Stimulation & Density";
+"product.shampooing.desc" = "Shampoo with caffeine and ginger to stimulate and densify";
+"product.serum.name" = "Balancing Scalp Serum – Daily Care & Hair Vitality";
+"product.serum.desc" = "Balancing serum for daily care and optimal hair vitality";
+"product.huile.name" = "Strengthening Hair Oil – Growth, Density & Deep Nutrition";
+"product.huile.desc" = "Strengthening oil for growth, density and deep hair nutrition";
+"product.dermaroller.name" = "Dermaroller";
+"product.dermaroller.desc" = "Dermaroller for growth stimulation and hair density (0.25mm / 0.5mm)";
+"product.complexe.name" = "Natural Anti-DHT Complex – Hair Support & Density";
+"product.complexe.desc" = "Natural anti-DHT complex to support hair growth and density";
+
+// MARK: - Activity Calendar View
+"activity.title" = "📅 Activity Calendar";
+"activity.stats.completed" = "Completed care";
+"activity.stats.activeDays" = "Active days";
+"activity.stats.analyses" = "Analyses";
+"activity.treatments.title" = "💊 Day treatments";
+"activity.analysis.title" = "📸 Analysis performed";
+"activity.globalScore" = "Score: %d/100";
+"activity.analysis.date" = "On %@";
+"activity.empty.title" = "No activity this day";
+"activity.empty.desc" = "No treatment or analysis scheduled for this date";
+
+// MARK: - Add Care Item View
+"addcare.title" = "Add a care item";
+"addcare.product.name" = "Product or care name *";
+"addcare.product.name.error" = "Name is required";
+"addcare.type" = "Care type";
+"addcare.schedule.title" = "Schedule *";
+"addcare.schedule.error" = "Select at least one time";
+"addcare.custom.time" = "Custom time";
+"addcare.custom.time.picker" = "Time";
+"addcare.recurrence.title" = "Recurrence *";
+"addcare.recurrence.description" = "This reminder will be automatically repeated according to your configuration";
+"addcare.recurrence.daily" = "Every day";
+"addcare.recurrence.weekdays" = "Mon-Fri";
+"addcare.recurrence.weekend" = "Weekend";
+"addcare.recurrence.custom" = "Custom";
+"addcare.recurrence.select.days" = "Select specific days";
+"addcare.recurrence.select.error" = "Select at least one day";
+"addcare.notifications.title" = "Notifications";
+"addcare.notifications.enable" = "Enable notifications";
+"addcare.notifications.request" = "Request authorization";
+"addcare.notes.title" = "Notes (optional)";
+"addcare.notes.placeholder" = "Add notes...";
+"addcare.button.add" = "Add";
+"addcare.notifications.alert.title" = "Notifications not authorized";
+"addcare.notifications.alert.message" = "Please authorize notifications in the app settings to receive reminders.";
+"addcare.section.info" = "Care Information";
+"addcare.recurrence.desc.daily" = "The reminder will repeat every day";
+"addcare.recurrence.desc.weekdays" = "The reminder will repeat Monday through Friday";
+"addcare.recurrence.desc.weekend" = "The reminder will repeat on weekends";
+"addcare.recurrence.desc.custom" = "The reminder will repeat: %@";
+
+// MARK: - App Benefits (Analysis View)
+"analysis.benefits.title" = "🔥 Why choose BaldApp?";
+"analysis.benefit.diagnostic.title" = "Real & fast diagnostic";
+"analysis.benefit.diagnostic.desc" = "Accurate analysis in 30 seconds";
+"analysis.benefit.ai.title" = "Specialized AI 24/7";
+"analysis.benefit.ai.desc" = "Expert always available";
+"analysis.benefit.shop.title" = "Exclusive shop";
+"analysis.benefit.shop.desc" = "Special access & discounts";
+"analysis.benefit.routine.title" = "Personalized routine";
+"analysis.benefit.routine.desc" = "Notifications to stay consistent";
+"analysis.benefit.profile.title" = "Complete tracking";
+"analysis.benefit.profile.desc" = "All progress metrics";
+
+// MARK: - Footer/Tab Bar
+"footer.diagnostic" = "Diagnostic";
+"footer.ai" = "AI Specialist";
+"footer.products" = "Products";
+"footer.routine" = "Routine";
+"footer.profile" = "Profile";
+
+// MARK: - Diagnostic Score Titles
+"diagnostic.score.title.80plus" = "👑 HAIR LEGEND 👑";
+"diagnostic.score.title.60to79" = "😎 MAINSTREAM STYLE 😎";
+"diagnostic.score.title.50to59" = "😊 WE GOT THIS 💪";
+"diagnostic.score.title.40to49" = "😄 OPTIMISTIC MODE ACTIVATED 😄";
+"diagnostic.score.title.30to39" = "🥚 AERODYNAMIC MODE 🥚";
+"diagnostic.score.title.below30" = "🥚 STREAMLINE MODE ON 🥚";
+
+// MARK: - Diagnostic Score Descriptions
+"diagnostic.score.desc.60to79" = "We're on the right track bro! Your hair already thanks you, keep it up! 🔥💪";
+"diagnostic.score.desc.50to59" = "Great foundation! Now we're gonna turn this into total success! 🚀✨";
+"diagnostic.score.desc.40to49" = "Every expert started somewhere! You have everything you need to get there! 💎🔥";
+"diagnostic.score.desc.30to39" = "This is the beginning of an incredible transformation! Hold on, it's gonna be epic! 🌟💪";
+"diagnostic.score.desc.below30" = "The best time to start is now! Your future self will thank you! 🚀💎";
+"diagnostic.analyzing" = "Analysis in progress... 🔍";
+"diagnostic.phase.empty" = "Acting now maximizes your chances of keeping your hair! 💪";
+"history.title.full" = "📸 Analysis History";

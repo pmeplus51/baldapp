@@ -1,0 +1,60 @@
+// MARK: - FAQ View
+"faq.title" = "Frequently Asked Questions";
+"faq.subtitle" = "Find the answers to your questions";
+"faq.close" = "Close";
+"faq.contact.title" = "Can't find your answer?";
+"faq.contact.subtitle" = "Contact our support team";
+"faq.contact.button" = "Contact us";
+"faq.q1.question" = "How does AI photo analysis work?";
+"faq.q1.answer" = "Our AI uses advanced computer vision algorithms to analyze photos of your scalp. Take up to 2 photos from different angles (front and top), and our system evaluates hair density, frontal recession, and other indicators to provide an accurate diagnosis in less than 30 seconds.";
+"faq.q2.question" = "Are the results reliable?";
+"faq.q2.answer" = "Our system is based on standardized medical evaluations (Norwood scale) and uses algorithms trained on thousands of images. The results provide an accurate indication, but do not replace a professional medical consultation. For a definitive diagnosis, consult a dermatologist.";
+"faq.q3.question" = "How many photos can I send for analysis?";
+"faq.q3.answer" = "You can send up to 2 photos of your scalp. We recommend taking a front photo and one from above (vertex) to get the best results. Make sure the photos are taken in a well-lit area with the scalp clearly visible.";
+"faq.q4.question" = "How do I configure my care reminders?";
+"faq.q4.answer" = "Go to the 'Routine' tab and click the 'Add' button. You can choose your products, intake times (morning, noon, evening, etc.) and set the recurrence (daily, weekdays, weekend or custom). Notifications will automatically trigger at the configured times.";
+"faq.q5.question" = "Can I use the app without creating an account?";
+"faq.q5.answer" = "No, signing in with Apple is required to use the application. This allows us to save your analyses, your personalized routine, and your data securely. Your data remains private and is never shared.";
+"faq.q6.question" = "How can the specialized AI help me?";
+"faq.q6.answer" = "The specialized AI is available 7/7 and can answer all your questions about baldness, hair care, recommended products and your routine. It adapts to your profile and provides personalized advice based on your diagnosis.";
+"faq.q7.question" = "Are the recommended products medically tested?";
+"faq.q7.answer" = "We only recommend scientifically recognized products containing validated ingredients for hair growth (such as minoxidil, finasteride, biotin, etc.). Each product is selected based on your profile and your stage of baldness.";
+"faq.q8.question" = "Can I track my progress over time?";
+"faq.q8.answer" = "Yes! The application records all your analyses. You can see the evolution of your hair density and frontal recession in the 'Diagnostic' tab. We recommend doing a new analysis every 3-6 months to track your progress.";
+"faq.q9.question" = "What should I do if the results indicate an advanced stage?";
+"faq.q9.answer" = "If the results indicate an advanced stage, we strongly recommend that you consult a dermatologist or hair specialist. A professional diagnosis is essential to establish a treatment plan adapted to your situation.";
+"faq.q10.question" = "Is my data secure?";
+"faq.q10.answer" = "Absolutely. Your photos and personal data are encrypted and stored securely. We strictly respect your privacy and never share your information with third parties. You can manage your privacy preferences in the application settings.";
+
+// MARK: - Privacy Policy View
+"privacy.title" = "Privacy Policy";
+"privacy.lastUpdate" = "Last updated: January 2026";
+"privacy.close" = "Close";
+"privacy.section1.title" = "Data Controller";
+"privacy.section1.content" = "The data controller is PMEplus, SAS registered in the Reims Trade and Companies Register under number 988 874 673, whose registered office is located at 130 Boulevard Albert 1er, 51100 Reims, France.\n\nContact: pmeplus51@gmail.com";
+"privacy.section2.title" = "Data Collected";
+"privacy.section2.content" = "As part of using the BaldApp application, PMEplus may collect the following data:\n\n• Identification data: name, first name, email address (via Sign in with Apple), Apple user ID\n• Connection data: IP address, connection logs (via iCloud)\n• Service-related data: analyzed photos (temporarily), diagnostic results, analysis history, recommended products\n• Routine data: care schedule, configured reminders, notifications\n• Profile data: profile photo (optional), usage statistics\n\nAll data is stored locally on your iOS device and synchronized via iCloud if enabled. Photos are sent only for AI analysis and are not stored by our servers.";
+"privacy.section3.title" = "Processing Purposes";
+"privacy.section3.content" = "The collected data is used for:\n\n• Providing the AI analysis service for your scalp\n• Generating personalized diagnostics and product recommendations\n• Managing your care routine and sending notification reminders\n• Improving the functioning and accuracy of the application\n• Ensuring technical support and service security\n• Complying with legal obligations";
+"privacy.section4.title" = "Legal Basis for Processing";
+"privacy.section4.content" = "Data processing is based on:\n\n• User consent (sign in via Sign in with Apple)\n• Contract performance (use of the application and services provided)\n• PMEplus's legitimate interest (continuous improvement of the service, security)\n• Compliance with legal obligations (data security, GDPR)";
+"privacy.section5.title" = "Data Recipients";
+"privacy.section5.content" = "Your personal data is never sold or shared with third parties for commercial purposes.\n\nIt may only be shared with:\n\n• Apple services (iCloud for synchronization, Sign in with Apple for authentication)\n• Our AI analysis provider (n8n) for temporary photo processing\n• Legal authorities in case of legal obligation\n\nPhotos are sent only for analysis and deleted after processing.";
+"privacy.section6.title" = "Retention Period";
+"privacy.section6.content" = "• Account data: retained as long as the account is active or until deletion by the user\n• Analysis photos: deleted immediately after processing, not stored on our servers\n• Diagnostic data: stored locally on your device, synchronized via iCloud if enabled\n• Routine data: stored locally on your device\n• Technical data (logs): retained for a maximum of 12 months\n• Data deleted by the user: permanently deleted within 30 days";
+"privacy.section7.title" = "Data Security";
+"privacy.section7.content" = "PMEplus implements all necessary technical and organizational measures to protect your data:\n\n• Encryption of data in transit (HTTPS)\n• Secure storage via Apple services (iCloud)\n• Restricted access to data\n• No photo storage on our servers\n• Compliance with iOS and Apple security standards\n\nYour data benefits from the enhanced security of Apple services.";
+"privacy.section8.title" = "User Rights";
+"privacy.section8.content" = "In accordance with GDPR and the Data Protection Act, you have the following rights:\n\n• Right of access to your personal data\n• Right to rectification of your data\n• Right to deletion of your data\n• Right to data portability\n• Right to object to processing\n• Right to restriction of processing\n• Right to withdraw your consent at any time\n\nThese rights can be exercised:\n• Directly in the application (account deletion, data export)\n• By email to pmeplus51@gmail.com";
+"privacy.section9.title" = "Location Data";
+"privacy.section9.content" = "The BaldApp application does not collect your geographic location data. Only data necessary for the functioning of the application is collected (see section 2).";
+"privacy.section10.title" = "Transfer Outside EU";
+"privacy.section10.content" = "Apple services (iCloud, Sign in with Apple) may use servers outside the EU. These transfers are governed by:\n\n• Standard contractual clauses of the European Commission (SCC)\n• Apple's contractual guarantees (GDPR compliance)\n\nThis ensures an adequate level of protection for your data.";
+"privacy.section11.title" = "Cookies and Trackers";
+"privacy.section11.content" = "The BaldApp application uses standard iOS technologies:\n\n• Device identifiers (for synchronization via iCloud)\n• Authentication tokens (Sign in with Apple)\n• No third-party cookies or advertising trackers\n• No advertising analytics collection\n\nNo cookies are used in the iOS application.";
+"privacy.section12.title" = "Complaints";
+"privacy.section12.content" = "If you believe your rights have not been respected, you can file a complaint with the CNIL (Commission Nationale de l'Informatique et des Libertés):\n\n• Website: www.cnil.fr\n• Address: 3 Place de Fontenoy - TSA 80715 - 75334 PARIS CEDEX 07\n• Phone: 01 53 73 22 22";
+"privacy.contact.title" = "Questions or requests?";
+"privacy.contact.subtitle" = "For any questions regarding this privacy policy or to exercise your rights, contact us:";
+
+
